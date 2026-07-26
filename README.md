@@ -11,13 +11,13 @@ Started coding out of boredom, building small games (2048, Connect Four, Kniffel
 <div align="center">
 
 #### Languages
-<img src="https://img.shields.io/badge/Python-1F3864?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/Java-1F3864?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/Go-1F3864?style=flat" height="28"/>
+<img src="https://img.shields.io/badge/Python-1F3864?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Java-1F3864?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Go-1F3864?style=flat" height="36"/>
 
 #### ML & Computer Vision
-<img src="https://img.shields.io/badge/PyTorch-2E5C8A?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/OpenCV-2E5C8A?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/OCR-2E5C8A?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/Real--Time_Inference-2E5C8A?style=flat" height="28"/>
+<img src="https://img.shields.io/badge/PyTorch-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/OpenCV-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/OCR-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Real--Time_Inference-2E5C8A?style=flat" height="36"/>
 
 #### Databases & Cloud
-<img src="https://img.shields.io/badge/SQL-58A6FF?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/NoSQL-58A6FF?style=flat" height="28"/> &nbsp; <img src="https://img.shields.io/badge/Google_Cloud-58A6FF?style=flat" height="28"/>
+<img src="https://img.shields.io/badge/SQL-58A6FF?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/NoSQL-58A6FF?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Google_Cloud-58A6FF?style=flat" height="36"/>
 
 </div>
 
