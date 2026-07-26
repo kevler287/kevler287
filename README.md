@@ -23,7 +23,7 @@ Started coding out of boredom, building small games (2048, Connect Four, Kniffel
 
 
 ## Featured Project
-[TCG Scanner](https://github.com/kevin/tcgscanner) — end-to-end pipeline for real-time trading card detection & OCR *(work in progress)*
+[TCG Scanner](https://github.com/kevler287/tcgscanner) — end-to-end pipeline for real-time trading card detection & OCR *(work in progress)*
 
 ![TCG Scanner Pipeline](images/demo_img.jpg)
 *Left: raw frame with segmentation mask (mask accuracy actively being improved) · Right: warped card, ready for OCR on cropped fields*
