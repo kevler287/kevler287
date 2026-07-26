@@ -11,13 +11,13 @@ Started coding out of boredom, building small games (2048, Connect Four, Kniffel
 <div align="center">
 
 #### Languages
-<img src="https://img.shields.io/badge/Python-1F3864?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Java-1F3864?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Go-1F3864?style=flat" height="36"/>
+![Python](https://img.shields.io/badge/Python-1F3864?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-1F3864?style=for-the-badge) ![Go](https://img.shields.io/badge/Go-1F3864?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-1F3864?style=for-the-badge)
 
 #### ML & Computer Vision
-<img src="https://img.shields.io/badge/PyTorch-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/OpenCV-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/OCR-2E5C8A?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Real--Time_Inference-2E5C8A?style=flat" height="36"/>
+![PyTorch](https://img.shields.io/badge/PyTorch-2E5C8A?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-2E5C8A?style=for-the-badge) ![OCR](https://img.shields.io/badge/OCR-2E5C8A?style=for-the-badge) ![Real--Time_Inference](https://img.shields.io/badge/Real--Time_Inference-2E5C8A?style=for-the-badge)
 
 #### Databases & Cloud
-<img src="https://img.shields.io/badge/SQL-58A6FF?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/NoSQL-58A6FF?style=flat" height="36"/> &nbsp; <img src="https://img.shields.io/badge/Google_Cloud-58A6FF?style=flat" height="36"/>
+![SQL](https://img.shields.io/badge/SQL-58A6FF?style=for-the-badge) ![NoSQL](https://img.shields.io/badge/NoSQL-58A6FF?style=for-the-badge) ![Google_Cloud](https://img.shields.io/badge/Google_Cloud-58A6FF?style=for-the-badge)
 
 </div>
 
